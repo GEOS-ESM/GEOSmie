@@ -48,7 +48,7 @@ if __name__ == "__main__":
 
   parser.add_option("-c","--classic",
                     action="store_true", dest="classic", default=False,
-                    help="write output filename is legacy dimensioning")
+                    help="write output filename with legacy dimensioning")
 
   # TODO! add flag for running bands either in combination or separately
   # so like mode = [scatonly, bandsonly, both]
